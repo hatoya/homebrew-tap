@@ -1,6 +1,6 @@
 cask "ccglance" do
-  version "1.21.0"
-  sha256 "d2e6fe6c0f7af043c4a7032837f562c8efc8bcd39dc923b739ca7418a9baea70"
+  version "1.22.0"
+  sha256 "206a2cabd8de68bca6aed649dbf719621a8b6d486e1ca767f4ee4f1225460a06"
 
   url "https://github.com/hatoya/ccglance/releases/download/v#{version}/ccglance.zip"
   name "ccglance"
